@@ -255,7 +255,7 @@ SE342-120: Implement Django database models and migrations
 
 - **University:** Maltepe University
 - **Department:** Software Engineering
-- **Course:** System Analysis and Design
+- **Course:** Software Validation and Testing
 - **Development Methodology:** Agile Scrum
 
 ---
